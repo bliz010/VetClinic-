@@ -1,0 +1,10 @@
+# --- Email ---
+EMAIL_FROM=
+EMAIL_PASS=
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+
+# --- Database ---
+DB_URL=jdbc:mysql://localhost:3306/vetclinic_db?sslMode=DISABLED&serverTimezone=UTC
+DB_USER=
+DB_PASS=
